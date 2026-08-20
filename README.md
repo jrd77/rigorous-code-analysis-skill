@@ -152,7 +152,7 @@ Clone the repository and copy the skill into the location used by your coding ag
 Example:
 
 ```bash
-git clone https://github.com/<your-username>/rigorous-code-analysis-skill.git
+git clone https://github.com/jrd77/rigorous-code-analysis-skill.git
 ```
 
 Then place the skill directory according to your agent's skill configuration.
